@@ -1,24 +1,38 @@
-function Navbar() {
+import {
+  FaBars,
+  FaYoutube,
+  FaSearch,
+  FaMicrophone,
+  FaBell,
+  FaUserCircle,
+} from "react-icons/fa";
+function Navbar({ onSearch }) {
   return (
     <nav className="h-16 bg-black text-white flex items-center px-6">
-      {/*Logo*/}
-      <div className="text-xl font-bold text-red-600">YouTube Clone</div>
+      <FaBars className="text-xl cursor-pointer" />
+      <div className="flex items-center gap-1 text-red-600 text-xl font-bold">
+        <FaYoutube />
+        YouTube
+      </div>
 
       {/*Search*/}
       <div className="flex items-center gap-2">
         <input
           type="text"
           placeholder="Search"
+          onChange={(e) => onSearch(e.target.value)}
           className="border rounded-full px-4 py-2 w-80"
         />
-        <button className="bg-gray-200 px-5 py-2 rounded-full">Search</button>
+        <button className="bg-gray-200 px-5 py-2 rounded-1-full flex-1 outline-none">
+          <FaSearch />
+        </button>
+        <FaMicrophone className="text-xl cursor-pointer" />
       </div>
 
       {/* User actions */}
-      <div>
-        <button className="bg-black text-white px-4 py-2 rounded-full">
-          Sign in
-        </button>
+      <div className="flex item-center gap-4">
+        <FaBell className="text-xl cursor-pointer" />
+        <FaUserCircle className="text-2xl cursor-pointer" />
       </div>
     </nav>
   );

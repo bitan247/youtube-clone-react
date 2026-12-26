@@ -19,3 +19,4 @@ function VideoCard({ video }) {
     </div>
   );
 }
+export default VideoCard;

@@ -9,9 +9,7 @@ function App() {
       <Route
         path="/"
         element={
-          <Layout>
-            <Home />
-          </Layout>
+          <Layout>{(searchTerm) => <Home searchTerm={searchTerm} />}</Layout>
         }
       />
       <Route
