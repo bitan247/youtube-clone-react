@@ -6,6 +6,7 @@ import {
   FaBell,
   FaUserCircle,
 } from "react-icons/fa";
+import { MdVideoCall } from "react-icons/md";
 function Navbar({ onSearch }) {
   return (
     <nav className="h-16 bg-black text-white flex items-center px-6">
@@ -16,14 +17,14 @@ function Navbar({ onSearch }) {
       </div>
 
       {/*Search*/}
-      <div className="flex items-center gap-2">
+      <div className="sticky top-0 z-50 flex items-center gap-2 flex-1 max-w-2xl mx-auto">
         <input
           type="text"
           placeholder="Search"
           onChange={(e) => onSearch(e.target.value)}
-          className="border rounded-full px-4 py-2 w-80"
+          className="flex-1 border-gray-300 border rounded-1-full px-5 py-2 outline-none"
         />
-        <button className="bg-gray-200 px-5 py-2 rounded-1-full flex-1 outline-none">
+        <button className="border border-gray-300 bg-gray-100 px-5 py-2 rounded-1-full flex items-center justify-center">
           <FaSearch />
         </button>
         <FaMicrophone className="text-xl cursor-pointer" />

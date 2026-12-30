@@ -16,7 +16,7 @@ function App() {
         path="/watch/:id"
         element={
           <Layout>
-            <Watch />
+            {()=><Watch/>}
           </Layout>
         }
       />
@@ -24,7 +24,7 @@ function App() {
         path="/Search"
         element={
           <Layout>
-            <Search />
+            {()=><Search />}
           </Layout>
         }
       />
