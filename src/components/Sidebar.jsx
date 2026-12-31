@@ -9,8 +9,8 @@ const menuItems = [
 ];
 function Sidebar() {
   return (
-    <aside className="w-60 h-screen border-r">
-      <ul className="space-y-4">
+    <aside className=" md:bloack md:w-60 h-screen border-r">
+      <ul className="space-y-2 p-3">
         {menuItems.map((item) => (
           <li
             key={item.Name}
